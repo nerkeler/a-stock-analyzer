@@ -1,0 +1,12 @@
+Flask>=3.0
+flask-cors
+PyMySQL>=1.0
+DBUtils>=3.0
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+requests>=2.30
+PyYAML>=6.0
+pytz>=2023
+schedule>=1.0
+python-dotenv>=1.0

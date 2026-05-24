@@ -1,0 +1,116 @@
+# 信号权重配置（可调整）
+# 用于控制各策略信号在趋势评分中的权重
+
+weights:
+  # ── 基础技术组权重 ────────────────────────────────
+  bull_trend:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: trend
+
+  ma_golden_cross:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: trend
+
+  volume_breakout:
+    background: 1.0
+    qualifier_mult: 1.5
+    category: trend
+
+  dragon_head:
+    background: 1.0
+    qualifier_mult: 2.0
+    category: trend
+
+  shrink_pullback:
+    background: 1.0
+    qualifier_mult: 1.5
+    category: trend
+
+  bottom_volume:
+    background: 1.0
+    qualifier_mult: 1.5
+    category: reversal
+
+  box_oscillation:
+    background: 0.0
+    qualifier_mult: 1.0
+    category: framework
+
+  neutral_breakout:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: framework
+
+  n_pattern:
+    background: 1.0
+    qualifier_mult: 1.2
+    category: framework
+
+  emotion_cycle:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: framework
+
+  one_yang_three_yin:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: pattern
+
+  divergence:
+    background: 1.5
+    qualifier_mult: 1.0
+    category: framework
+
+  # ── 量价口诀组权重 ───────────────────────────────
+  high_lock:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: volume_price
+
+  high_distribute:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: volume_price
+
+  bottom_active:
+    background: 1.0
+    qualifier_mult: 1.5
+    category: volume_price
+
+  vol_up_price_flat:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: volume_price
+
+  vol_flat_price_up:
+    background: 1.2
+    qualifier_mult: 1.0
+    category: volume_price
+
+  gap_pullback:
+    background: 1.0
+    qualifier_mult: 1.5
+    category: pattern
+
+  yearly_line:
+    background: 1.0
+    qualifier_mult: 1.5
+    category: trend
+
+  panic_rebound:
+    background: 1.0
+    qualifier_mult: 1.0
+    category: reversal
+
+# ── 建议阈值配置 ──────────────────────────────────
+advice_thresholds:
+  hold_score: 60       # score >= 60 → 强势持有
+  add_score: 25        # score >= 25 + 特殊信号 → 加仓机会
+  watch_score: 0       # 0 <= score < 40 → 减仓观察
+  stop_score: -40      # score <= -40 → 止损离场
+
+# ── 板块风险阈值 ──────────────────────────────────
+sector_risk:
+  concentration_warn: 0.5  # 板块集中度 > 50% 报警
