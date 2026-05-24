@@ -1,0 +1,116 @@
+/* ===== 移动端适配 ===== */
+
+.mobile-drawer {
+  display: none;
+}
+
+.mobile-menu-btn {
+  display: none !important;
+}
+
+/* 默认搜索框 */
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  width: 100%;
+  min-width: 0;
+  padding: 4px 0;
+  border-bottom: 1px solid #ccc;
+  border-bottom-color: var(--color-border);
+}
+
+.search-input::placeholder {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+}
+
+/* 移动端 <= 768px */
+@media (max-width: 768px) {
+  .desktop-sider {
+    display: none !important;
+  }
+
+  .mobile-drawer {
+    display: block;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex !important;
+  }
+
+  .main-layout {
+    margin-left: 0 !important;
+  }
+
+  .main-layout > .ant-layout-content {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
+
+/* 小屏平板 769px - 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .main-layout {
+    margin-left: 80px !important;
+  }
+}
+
+/* 超小屏手机 <= 480px */
+@media (max-width: 480px) {
+  .search-input {
+    font-size: 12px;
+  }
+}
+
+/* 持仓分析页面 - 移动端 grid 修复 */
+@media (max-width: 768px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .pnl-cards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .health-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .account-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .analysis-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .pnl-cards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .health-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .account-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .analysis-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+}

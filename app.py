@@ -4,6 +4,7 @@ Flask 应用入口
 所有业务逻辑已拆分到 services/ 和 routes/
 """
 from flask import Flask, jsonify, abort
+import os
 
 # ── Flask 实例 ──────────────────────────────────────────
 app = Flask(__name__)
@@ -45,4 +46,5 @@ app.register_blueprint(short_score_bp)
 
 # ── 启动 ────────────────────────────────────────────────
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5555, debug=False)
+    port = int(os.environ.get("FLASK_PORT", "5555"))
+    app.run(host="0.0.0.0", port=port, debug=False)
